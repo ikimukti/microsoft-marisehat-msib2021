@@ -1,0 +1,22 @@
+# Sistem operasi / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python / notebook (bila analisis ditambahkan)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data lokal sementara — dataset resmi tetap di repo, jangan commit salinan kerja
+*.tmp.csv
+*.bak
+
+# Secret — jangan pernah commit
+.env
+.env.*
+!.env.example
