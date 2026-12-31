@@ -18,4 +18,4 @@ Arsip dataset capstone Microsoft MSIB 2021 (MariSehat): satu dataset CSV COVID-1
 ## Pemeriksaan yang terbukti
 
 - Struktur CSV bisa diperiksa dengan parser CSV standar; header ber-BOM sehingga Python perlu `encoding="utf-8-sig"`.
-- CI saat ini (`.woodpecker.yaml`) hanya smoke test `echo` + `ls`; belum ada validasi dataset (lihat issue audit).
+- CI (`.woodpecker.yaml`, image Alpine ter-pin digest) menjalankan `sh scripts/check_dataset.sh`: SHA-256, 41 kolom, kunci (`Date`,`Location`) unik, identitas kasus aktif, dan New tidak negatif. Skrip mengasumsikan tidak ada koma di dalam tanda kutip (terbukti 0 karakter kutip di file saat ini); bila format berubah, perbarui skripnya.
