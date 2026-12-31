@@ -16,3 +16,9 @@ Pakai template issue yang tersedia dan sertakan bukti:
 - Dokumentasi (`README.md`, `DATA_DICTIONARY.md`) boleh diperbaiki lewat PR; jangan mengarang sumber/rumus yang belum terverifikasi.
 - Jangan memasukkan secret, token, atau data pribadi. Repo ini publik.
 - Lisensi repo GPL-3.0 (lihat `LICENSE`); jangan mengganti lisensi tanpa keputusan pemilik.
+
+## Pemeriksaan sebelum PR
+
+Jalankan `sh scripts/check_dataset.sh` dan tempel outputnya di PR.
+Bila dataset berubah dengan persetujuan pemilik, perbarui SHA-256 di
+`README.md` dan `scripts/check_dataset.sh` dalam PR yang sama.
