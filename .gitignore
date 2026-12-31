@@ -20,3 +20,17 @@ venv/
 .env
 .env.*
 !.env.example
+
+# Kunci & kredensial lokal
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+
+# Dump & salinan kerja data lokal (dataset resmi tetap ter-commit)
+*.sql
+*.sqlite
+*.db
+*.xlsx
+*.zip
