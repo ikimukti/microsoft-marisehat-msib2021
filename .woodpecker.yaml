@@ -1,6 +1,5 @@
 steps:
-  - name: smoke
-    image: alpine:3.20
+  - name: check-dataset
+    image: alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
     commands:
-      - echo "local CI smoke ok"
-      - ls -la
+      - sh scripts/check_dataset.sh
