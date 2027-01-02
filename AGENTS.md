@@ -4,7 +4,7 @@ Panduan untuk agen AI dan kontributor otomatis di repo ini.
 
 ## Tentang repo
 
-Arsip dataset capstone Microsoft MSIB 2021 (MariSehat): satu dataset CSV COVID-19 per provinsi Indonesia (`Dataset Raw - MariSehat.csv`, 16.283 baris data, 41 kolom), README, LICENSE GPL-3.0, dan CI Woodpecker smoke test. Belum ada kode analisis/notebook.
+Arsip dataset capstone Microsoft MSIB 2021 (MariSehat): satu dataset CSV COVID-19 per provinsi Indonesia (`Dataset Raw - MariSehat.csv`, 16.283 baris data, 41 kolom), README, LICENSE GPL-3.0, dan CI Woodpecker validasi dataset. Belum ada kode analisis/notebook.
 
 ## Aturan
 
