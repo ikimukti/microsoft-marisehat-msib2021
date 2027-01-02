@@ -14,7 +14,9 @@ Repo ini adalah arsip dataset capstone MSIB 2021 tentang COVID-19 di Indonesia. 
 
 | File | Keterangan |
 |---|---|
-| `Dataset Raw - MariSehat.csv` | Dataset mentah COVID-19: 16.283 baris data + 1 baris header, 41 kolom, 3.764.997 byte. SHA-256: `faa9ffebcd81ce7486e8cec070628acad3b191d74629de6efb783dd70ab36cdd` (dicatat 2026-12-31; bila dataset dikoreksi, checksum ini dan di `scripts/check_dataset.sh` wajib diperbarui dalam PR yang sama). Lokasi: 34 lokasi (level Country dan Province). Baris pertama `1/8/2020`, baris terakhir `7/9/2021` (format tanggal apa adanya di file, diduga bulan/tanggal/tahun — belum terverifikasi dari sumber). |
+| `Dataset Raw - MariSehat.csv` | Dataset mentah COVID-19: 16.283 baris data + 1 baris header, 41 kolom, 3.764.997 byte. SHA-256: `faa9ffebcd81ce7486e8cec070628acad3b191d74629de6efb783dd70ab36cdd` (dicatat 2026-12-31; bila dataset dikoreksi, checksum ini dan di `scripts/check_dataset.sh` wajib diperbarui dalam PR yang sama). Lokasi: 34 lokasi (level Country dan Province). Baris pertama `1/8/2020`, baris terakhir `7/9/2021` (format tanggal apa adanya di file, bulan/tanggal/tahun, terbukti dari rentang komponen tanggal di file — lihat `DATA_QUALITY.md`). |
+| `data/marisehat-clean.csv` | Versi bersih turunan (36 kolom): tanpa BOM, tanggal ISO, persen numerik, 5 kolom kosong dibuang. Dibuat `scripts/make_clean_dataset.py`; nilai/anomali sama dengan mentah. Lihat `DATA_QUALITY.md`. |
+| `DATA_QUALITY.md` | Anomali terhitung, bukti format tanggal, aturan agregasi, transformasi versi bersih. |
 | `DATA_DICTIONARY.md` | Kamus data 41 kolom berdasarkan nama kolom; sumber dan rumus belum terverifikasi. |
 | `LICENSE` | GPL-3.0. |
 | `.woodpecker.yaml` | CI Woodpecker: menjalankan `scripts/check_dataset.sh`. |

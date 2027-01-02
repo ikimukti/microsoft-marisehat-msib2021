@@ -9,3 +9,6 @@ steps:
     image: alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
     commands:
       - sh scripts/check_dataset.sh
+      - test -f data/marisehat-clean.csv && test -f DATA_QUALITY.md
+      - test "$(wc -l < data/marisehat-clean.csv)" -eq 16284
+      - head -1 data/marisehat-clean.csv | grep -q "^Date,Location ISO Code"
